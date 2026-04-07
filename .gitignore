@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Mac
+.DS_Store
+
+# Env / secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# BigQuery creds (if any later)
+*.json
