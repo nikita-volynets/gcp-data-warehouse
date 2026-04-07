@@ -1,0 +1,6 @@
+models:
+  - name: fct_github_issues
+    columns:
+      - name: created_date
+        tests:
+          - not_null

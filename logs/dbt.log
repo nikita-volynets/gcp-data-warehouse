@@ -1,0 +1,46 @@
+==================== 2026-04-07T22:01:11.215371Z | 019d69f6-bd20-7cb2-a922-01764845a278 ====================
+22:01:11.218276 [info ]: Installing dbt project and profile setup
+22:01:11.239189 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+22:01:11.240644 [info ]: Success Project created successfully!
+22:01:11.240664 [info ]: Info Project name: jaffle_shop
+22:01:11.240673 [info ]: Info Project directory: jaffle_shop
+22:01:11.240972 [info ]: Info Setting up your profile...
+22:01:11.241774 [info ]: Loading ~/.dbt/profiles.yml
+22:01:11.248129 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+22:01:17.927404 [info ]: Info Creating new profile...
+22:01:18.955185 [info ]: Found dbt_cloud.yml configuration
+22:01:18.955285 [info ]: Found active project: dbt-gcp-starter-kit (ID: 441892)
+22:01:47.651319 [info ]: Info Backup created at /Users/nikita.volynets/.dbt/profiles.yml.bkp
+22:01:47.652839 [info ]: Success Profile written to /Users/nikita.volynets/.dbt/profiles.yml
+22:01:47.653970 [info ]: Validating profile inputs, adapters, and connection
+
+22:01:47.654776 [info ]: dbt-fusion 2.0.0-preview.148
+22:01:47.658303 [info ]: Started loading project
+22:01:47.672728 [info ]: Loading ~/.dbt/profiles.yml
+22:01:47.678745 [info ]: Finished loading project [  0.02s]
+22:01:47.679796 [info ]: Started debugging
+22:01:47.679893 [info ]: Debugging profile: dev
+22:01:47.679932 [info ]: Debugging dbt version: 2.0.0-preview.148
+22:01:47.679945 [info ]: Debugging platform: macos aarch64 (unix)
+22:01:47.680173 [info ]: Debugging adapter type: bigquery (remote)
+22:01:47.702511 [info ]: Debugging dependencies:
+  git: OK
+22:01:47.705630 [info ]: Debugging connection:
+  "database": "brave-theater-492621-e3",
+  "schema": "analytics",
+  "timeout_seconds": 300,
+  "method": "oauth",
+  "maximum_bytes_billed": 0,
+  "client_id": "100350284531562711709",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "location": "US",
+  "dataproc_batch": null
+22:01:49.750385 [debug]: Query executed on node unknown:
+select 1 as id
+22:01:49.750723 [info ]: Debugging connection test: OK
+22:01:49.750912 [info ]: Debugged All checks passed!
+22:01:49.750968 [info ]: Finished debugging [  2.07s]
+22:01:50.248687 [info ]: New version available 2.0.0-preview.166 (run `dbt system update`)
+22:01:50.337599 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [39.1s]

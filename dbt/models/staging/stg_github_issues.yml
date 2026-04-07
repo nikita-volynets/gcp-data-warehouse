@@ -1,0 +1,7 @@
+models:
+  - name: stg_github_issues
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
